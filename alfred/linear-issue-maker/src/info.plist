@@ -1,0 +1,883 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.alxscrm.linear-issue-maker-debug</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>10CCFAEE-35B2-440D-8585-6547E567BEDB</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>2B4B4C4B-91E6-40E8-9C54-02D44AA54A14</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>78C8DAA4-D603-45C4-8D26-4EE737E50FF1</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>45D49E96-8CBA-4DBD-97AC-206A5E413D9E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>3B17DD17-7838-45DF-BD85-C392E29FAF08</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>10CCFAEE-35B2-440D-8585-6547E567BEDB</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>45D49E96-8CBA-4DBD-97AC-206A5E413D9E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8D095363-20D3-4FDB-8C97-BAEE3426E9E0</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>7D78555A-34C8-4100-A146-461AC2E0F2A8</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>DB4AD685-8B6C-44E8-B0BA-6687CD550E5E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>8D095363-20D3-4FDB-8C97-BAEE3426E9E0</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>7D78555A-34C8-4100-A146-461AC2E0F2A8</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>DB4AD685-8B6C-44E8-B0BA-6687CD550E5E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4379A382-45DC-4CC5-84FC-32D98E93A95A</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>78C8DAA4-D603-45C4-8D26-4EE737E50FF1</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>751DCB00-1FBB-4F3D-91BE-DD6749B72F46</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Matt Fields</string>
+	<key>description</key>
+	<string>Create Linear issues from Alfred with verbose errors</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Linear Issue Maker (Debug)</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>skipqueryencode</key>
+				<false/>
+				<key>skipvarencode</key>
+				<false/>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>https://linear.app/</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>2B4B4C4B-91E6-40E8-9C54-02D44AA54A14</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>li</string>
+				<key>subtext</key>
+				<string></string>
+				<key>text</key>
+				<string>Go to Linear.app</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>3B17DD17-7838-45DF-BD85-C392E29FAF08</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>Created: {var:alfred_script_result}</string>
+				<key>title</key>
+				<string>Issue Created</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>4379A382-45DC-4CC5-84FC-32D98E93A95A</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>li</string>
+				<key>subtext</key>
+				<string></string>
+				<key>text</key>
+				<string>Log an Issue</string>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>45D49E96-8CBA-4DBD-97AC-206A5E413D9E</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query=$1
+
+if [ -z "$query" ]; then
+    export alfred_script_status="failure"
+    export alfred_script_error="Empty issue title"
+    echo -n "$alfred_script_status"
+    exit 0
+fi
+
+PYTHON_BIN="${PYTHON_BIN:-python3}"
+if ! command -v "$PYTHON_BIN" &gt;/dev/null 2&gt;&amp;1; then
+    export alfred_script_status="failure"
+    export alfred_script_error="Python not found: ${PYTHON_BIN}"
+    echo -n "$alfred_script_status"
+    exit 0
+fi
+
+output=$("$PYTHON_BIN" ./main.py "$query")
+exit_code=$?
+
+if [ $exit_code -eq 0 ]; then
+    export alfred_script_status="success"
+    export alfred_script_result="$output"
+else
+    export alfred_script_status="failure"
+    export alfred_script_error="$output"
+fi
+
+echo -n "$alfred_script_status"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>7D78555A-34C8-4100-A146-461AC2E0F2A8</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string></string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string></string>
+						<key>outputlabel</key>
+						<string>empty</string>
+						<key>uid</key>
+						<string>78C8DAA4-D603-45C4-8D26-4EE737E50FF1</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string></string>
+				<key>hideelse</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>10CCFAEE-35B2-440D-8585-6547E567BEDB</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string></string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>success</string>
+						<key>outputlabel</key>
+						<string>success</string>
+						<key>uid</key>
+						<string>78C8DAA4-D603-45C4-8D26-4EE737E50FF1</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string>fail</string>
+				<key>hideelse</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>DB4AD685-8B6C-44E8-B0BA-6687CD550E5E</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string>{query}</string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict>
+					<key>initial_query</key>
+					<string>{query}</string>
+				</dict>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>8D095363-20D3-4FDB-8C97-BAEE3426E9E0</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<false/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>Error: {var:alfred_script_error}</string>
+				<key>title</key>
+				<string>Issue Creation Failed</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>751DCB00-1FBB-4F3D-91BE-DD6749B72F46</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string># Linear Issue Maker (Debug)
+
+## Description
+
+Create Linear issues from Alfred and surface clear error messages on failure.
+
+## Required Settings
+
+- API_KEY: Personal Linear API key
+- TEAM_ID: Team UUID (Copy Model UUID for the team)
+
+## Optional Settings
+
+- PROJECT_ID: Default project UUID
+- STATE_ID: Default workflow state UUID (e.g., Triage)
+- BACKLOG_STATE_ID: Backlog state UUID (use -b flag)
+- ASSIGNEE_ID: Default assignee UUID
+- LABEL_IDS: Comma-separated label UUIDs
+- DEFAULT_PRIORITY: 0-4 or u/h/m/l/n
+- API_URL: Defaults to https://api.linear.app/graphql
+- PYTHON_BIN: Defaults to python3
+- DEBUG: true/1 to include full response on failure
+
+## Usage
+
+Keyword: li
+
+Flags (can be combined):
+- Priority: -u (urgent), -h (high), -m (medium), -l (low)
+- State: -b (backlog), -t (triage)
+
+Examples:
+- li Fix login bug
+- li Fix login bug -u
+- li Add docs -b
+- li New feature -u -b
+
+On failure you will see a notification with the error text. For deeper details, open Alfredx27s workflow debugger.</string>
+	<key>uidata</key>
+	<dict>
+		<key>10CCFAEE-35B2-440D-8585-6547E567BEDB</key>
+		<dict>
+			<key>xpos</key>
+			<real>220</real>
+			<key>ypos</key>
+			<real>270</real>
+		</dict>
+		<key>2B4B4C4B-91E6-40E8-9C54-02D44AA54A14</key>
+		<dict>
+			<key>xpos</key>
+			<real>370</real>
+			<key>ypos</key>
+			<real>105</real>
+		</dict>
+		<key>3B17DD17-7838-45DF-BD85-C392E29FAF08</key>
+		<dict>
+			<key>xpos</key>
+			<real>60</real>
+			<key>ypos</key>
+			<real>250</real>
+		</dict>
+		<key>4379A382-45DC-4CC5-84FC-32D98E93A95A</key>
+		<dict>
+			<key>xpos</key>
+			<real>945</real>
+			<key>ypos</key>
+			<real>255</real>
+		</dict>
+		<key>45D49E96-8CBA-4DBD-97AC-206A5E413D9E</key>
+		<dict>
+			<key>xpos</key>
+			<real>355</real>
+			<key>ypos</key>
+			<real>255</real>
+		</dict>
+		<key>751DCB00-1FBB-4F3D-91BE-DD6749B72F46</key>
+		<dict>
+			<key>xpos</key>
+			<real>940</real>
+			<key>ypos</key>
+			<real>385</real>
+		</dict>
+		<key>7D78555A-34C8-4100-A146-461AC2E0F2A8</key>
+		<dict>
+			<key>xpos</key>
+			<real>645</real>
+			<key>ypos</key>
+			<real>255</real>
+		</dict>
+		<key>8D095363-20D3-4FDB-8C97-BAEE3426E9E0</key>
+		<dict>
+			<key>xpos</key>
+			<real>575</real>
+			<key>ypos</key>
+			<real>285</real>
+		</dict>
+		<key>DB4AD685-8B6C-44E8-B0BA-6687CD550E5E</key>
+		<dict>
+			<key>xpos</key>
+			<real>815</real>
+			<key>ypos</key>
+			<real>275</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>Key Here</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>You can create a key by going to your linear account, going into settings, and selecting API</string>
+			<key>label</key>
+			<string>Your API Key</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>API_KEY</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>ID Here</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Enter Cmd-K in Linear, then search for UUID. Select Copy Model UUID, then find the team you want your issues to go to.</string>
+			<key>label</key>
+			<string>Your Team ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>TEAM_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional default project UUID.</string>
+			<key>label</key>
+			<string>Default Project ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>PROJECT_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional default workflow state UUID.</string>
+			<key>label</key>
+			<string>Default State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional Backlog state UUID. Use -b flag to create issues in Backlog.</string>
+			<key>label</key>
+			<string>Backlog State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>BACKLOG_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional Todo state UUID. Use -t flag.</string>
+			<key>label</key>
+			<string>Todo State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>TODO_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional In Progress state UUID. Use -ip flag.</string>
+			<key>label</key>
+			<string>In Progress State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>IN_PROGRESS_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional Done state UUID. Use -d flag.</string>
+			<key>label</key>
+			<string>Done State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>DONE_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Meatbags team UUID. Use -mb flag.</string>
+			<key>label</key>
+			<string>Meatbags Team ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>MEATBAGS_TEAM_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Meatbags Backlog state UUID (default for -mb).</string>
+			<key>label</key>
+			<string>MB Backlog State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>MB_BACKLOG_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Meatbags Todo state UUID.</string>
+			<key>label</key>
+			<string>MB Todo State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>MB_TODO_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Meatbags In Progress state UUID.</string>
+			<key>label</key>
+			<string>MB In Progress State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>MB_IN_PROGRESS_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Meatbags Done state UUID.</string>
+			<key>label</key>
+			<string>MB Done State ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>MB_DONE_STATE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID Here</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional default assignee UUID.</string>
+			<key>label</key>
+			<string>Default Assignee ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>ASSIGNEE_ID</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>UUID1, UUID2</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional comma-separated label UUIDs.</string>
+			<key>label</key>
+			<string>Default Label IDs</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>LABEL_IDS</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>u/h/m/l or 0-4</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional default priority when not provided in the query.</string>
+			<key>label</key>
+			<string>Default Priority</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>DEFAULT_PRIORITY</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>https://api.linear.app/graphql</string>
+				<key>placeholder</key>
+				<string>https://api.linear.app/graphql</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional Linear API URL override.</string>
+			<key>label</key>
+			<string>API URL</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>API_URL</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>python3</string>
+				<key>placeholder</key>
+				<string>python3</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Override the python binary if Alfred cannot find python3.</string>
+			<key>label</key>
+			<string>Python Binary</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>PYTHON_BIN</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>false</string>
+				<key>placeholder</key>
+				<string>true/false</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Set true to include full response in errors.</string>
+			<key>label</key>
+			<string>Debug</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>DEBUG</string>
+		</dict>
+	</array>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>2.0.0</string>
+	<key>webaddress</key>
+	<string>https://github.com/mattalexanderfields</string>
+</dict>
+</plist>
